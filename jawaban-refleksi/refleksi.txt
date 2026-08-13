@@ -1,0 +1,5 @@
+1.agar kita bisa mengerjakan atau mencoba fitur baru tanpa merusak kode yang utama yang sudah dijalankan dengan baik dari awal
+2.keuntungannya adalah mengurangi resiko error pada proyek pertama
+  memudahkan kerja sama tim karena setiap orang bisa mengerjakan di branch nya masing-masing
+   memudahkan kita juga untuk ngebatalin perubahan kalo terjadi kesalahan
+3.pas kita mau menambahkan fitur baru,memperbaiki error atau pas mau nyoba kode baru
